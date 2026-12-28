@@ -1,10 +1,10 @@
 # NotDefteri — Öğrenci Not Yönetim Sistemi
 
-Karadeniz Teknik Üniversitesi Bilgisayar Mühendisliği **BILB2001 (Yazılım Geliştirme I)** dersi kapsamında geliştirilen C++20 konsol uygulaması.
+Karadeniz Teknik Üniversitesi Bilgisayar Bilimleri **BILB2001 (Yazılım Geliştirme I)** dersi kapsamında geliştirilen C++20 konsol uygulaması.
 
 ## Geliştirici
 - **Ad Soyad:** Mustafa Mert Akın
-- **Bölüm / Sınıf:** Bilgisayar Mühendisliği, 2. Sınıf (KTÜ)
+- **Bölüm / Sınıf:** Bilgisayar Bilimleri, 2. Sınıf (KTÜ)
 - **Öğrenci No:** 453724
 
 ## Özellikler
