@@ -1,0 +1,22 @@
+# Build ve IDE klasörleri
+build/
+cmake-build-*/
+out/
+.idea/
+.vscode/
+
+# Derleme çıktıları
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Test / geçici dosyalar
+Testing/
+CTestTestfile.cmake
+*.tmp
+*.log
